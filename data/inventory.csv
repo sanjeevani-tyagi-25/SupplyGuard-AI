@@ -1,0 +1,31 @@
+Product_ID,Product_Name,Category,Current_Stock,Daily_Sales,Unit_Cost,Selling_Price,Lead_Time_Days,Expiry_Date,Supplier,Store_ID,Minimum_Stock
+P001,Whole Milk 1L,Dairy,18,42.0,111.43,181.08,3,2027-01-04,FreshValley Dairy Co.,STORE_A,80
+P001,Whole Milk 1L,Dairy,420,28.0,111.43,181.08,3,2027-01-06,FreshValley Dairy Co.,STORE_B,60
+P002,Artisan Bread Loaf,Bakery,28,26.0,102.15,208.94,2,2027-01-01,FreshValley Dairy Co.,STORE_A,50
+P002,Artisan Bread Loaf,Bakery,95,20.0,102.15,208.94,2,2027-01-02,FreshValley Dairy Co.,STORE_B,40
+P003,Basmati Rice 5kg,Grains & Staples,35,18.0,603.59,975.03,4,2027-08-25,PrimeHarvest Distributors,STORE_A,45
+P003,Basmati Rice 5kg,Grains & Staples,180,14.0,603.59,975.03,4,2027-08-25,PrimeHarvest Distributors,STORE_B,40
+P004,Butter Biscuits Pack,Snacks,210,12.0,130.0,241.44,3,2027-01-03,Apex Consumer Goods,STORE_A,40
+P004,Butter Biscuits Pack,Snacks,85,11.0,130.0,241.44,3,2027-02-11,Apex Consumer Goods,STORE_B,35
+P005,Sunflower Cooking Oil 1L,Pantry,110,16.0,260.01,408.58,4,2027-10-24,PrimeHarvest Distributors,STORE_A,45
+P005,Sunflower Cooking Oil 1L,Pantry,145,14.0,260.01,408.58,4,2027-10-24,PrimeHarvest Distributors,STORE_B,40
+P006,Refined Sugar 1kg,Grains & Staples,165,20.0,88.22,153.22,3,2027-12-28,PrimeHarvest Distributors,STORE_A,50
+P006,Refined Sugar 1kg,Grains & Staples,130,16.0,88.22,153.22,3,2027-12-28,PrimeHarvest Distributors,STORE_B,45
+P007,Farm Fresh Eggs (12pk),Dairy,34,24.0,195.01,334.3,2,2027-01-07,FreshValley Dairy Co.,STORE_A,45
+P007,Farm Fresh Eggs (12pk),Dairy,190,18.0,195.01,334.3,2,2027-01-09,FreshValley Dairy Co.,STORE_B,40
+P008,All-Purpose Flour 2kg,Grains & Staples,260,11.0,148.58,264.65,4,2027-06-26,PrimeHarvest Distributors,STORE_A,40
+P008,All-Purpose Flour 2kg,Grains & Staples,110,10.0,148.58,264.65,4,2027-06-26,PrimeHarvest Distributors,STORE_B,35
+P009,Orange Juice 1L,Beverages,46,17.0,171.79,306.44,3,2027-01-11,MetroExpress Wholesale,STORE_A,40
+P009,Orange Juice 1L,Beverages,115,14.0,171.79,306.44,3,2027-01-15,MetroExpress Wholesale,STORE_B,35
+P010,Salted Butter 250g,Dairy,78,13.0,213.58,366.8,3,2027-01-22,FreshValley Dairy Co.,STORE_A,35
+P010,Salted Butter 250g,Dairy,92,11.0,213.58,366.8,3,2027-01-25,FreshValley Dairy Co.,STORE_B,30
+P011,Fresh Vegetables Mix 1kg,Produce,38,25.0,139.29,269.29,2,2027-01-01,FreshValley Dairy Co.,STORE_A,50
+P011,Fresh Vegetables Mix 1kg,Produce,74,19.0,139.29,269.29,2,2027-01-02,FreshValley Dairy Co.,STORE_B,40
+P012,Assam Black Tea 250g,Beverages,195,7.0,222.86,417.87,5,2027-11-13,Apex Consumer Goods,STORE_A,30
+P012,Assam Black Tea 250g,Beverages,90,6.0,222.86,417.87,5,2027-11-13,Apex Consumer Goods,STORE_B,25
+P013,Roasted Coffee 200g,Beverages,58,9.0,390.01,724.31,5,2027-09-24,Apex Consumer Goods,STORE_A,25
+P013,Roasted Coffee 200g,Beverages,75,8.0,390.01,724.31,5,2027-09-24,Apex Consumer Goods,STORE_B,25
+P014,Herbal Bath Soap 4pk,Personal Care,220,8.0,195.01,362.15,4,2028-06-20,Apex Consumer Goods,STORE_A,35
+P014,Herbal Bath Soap 4pk,Personal Care,105,7.0,195.01,362.15,4,2028-06-20,Apex Consumer Goods,STORE_B,30
+P015,Revitalizing Shampoo 400ml,Personal Care,34,8.0,325.01,594.3,5,2028-04-21,Apex Consumer Goods,STORE_A,25
+P015,Revitalizing Shampoo 400ml,Personal Care,82,7.0,325.01,594.3,5,2028-04-21,Apex Consumer Goods,STORE_B,25

@@ -1,0 +1,46 @@
+Supplier_ID,Supplier_Name,Product_ID,Unit_Price,Delivery_Days,Reliability_Score,Minimum_Order_Quantity,Available_Quantity
+SUP01,FreshValley Dairy Co.,P001,111.43,2,0.95,40,500
+SUP02,MetroExpress Wholesale,P001,153.22,1,0.92,20,350
+SUP03,PrimeHarvest Distributors,P001,122.58,4,0.86,50,400
+SUP01,FreshValley Dairy Co.,P002,102.15,2,0.94,30,300
+SUP02,MetroExpress Wholesale,P002,134.65,1,0.91,20,250
+SUP04,Apex Consumer Goods,P002,113.29,3,0.88,35,200
+SUP03,PrimeHarvest Distributors,P003,603.59,4,0.88,20,400
+SUP02,MetroExpress Wholesale,P003,705.74,2,0.92,15,250
+SUP04,Apex Consumer Goods,P003,645.38,3,0.9,25,300
+SUP04,Apex Consumer Goods,P004,130.0,3,0.9,25,400
+SUP03,PrimeHarvest Distributors,P004,120.72,5,0.85,40,500
+SUP02,MetroExpress Wholesale,P004,157.86,1,0.92,20,300
+SUP03,PrimeHarvest Distributors,P005,260.01,4,0.88,20,350
+SUP04,Apex Consumer Goods,P005,283.22,3,0.91,20,300
+SUP02,MetroExpress Wholesale,P005,320.37,1,0.92,15,200
+SUP03,PrimeHarvest Distributors,P006,88.22,3,0.89,30,600
+SUP04,Apex Consumer Goods,P006,97.5,3,0.9,25,450
+SUP02,MetroExpress Wholesale,P006,118.86,1,0.92,20,300
+SUP01,FreshValley Dairy Co.,P007,195.01,2,0.94,25,400
+SUP02,MetroExpress Wholesale,P007,236.79,1,0.92,20,300
+SUP03,PrimeHarvest Distributors,P007,208.94,4,0.85,30,250
+SUP03,PrimeHarvest Distributors,P008,148.58,4,0.88,25,500
+SUP04,Apex Consumer Goods,P008,162.5,3,0.9,20,350
+SUP02,MetroExpress Wholesale,P008,195.01,2,0.92,15,250
+SUP02,MetroExpress Wholesale,P009,171.79,2,0.92,20,350
+SUP01,FreshValley Dairy Co.,P009,165.29,3,0.94,25,300
+SUP04,Apex Consumer Goods,P009,181.08,3,0.89,20,280
+SUP01,FreshValley Dairy Co.,P010,213.58,2,0.95,20,300
+SUP02,MetroExpress Wholesale,P010,255.37,1,0.91,15,250
+SUP04,Apex Consumer Goods,P010,230.29,3,0.89,20,220
+SUP01,FreshValley Dairy Co.,P011,139.29,2,0.93,25,350
+SUP02,MetroExpress Wholesale,P011,176.43,1,0.91,15,280
+SUP03,PrimeHarvest Distributors,P011,146.72,3,0.84,30,250
+SUP04,Apex Consumer Goods,P012,222.86,4,0.91,15,300
+SUP03,PrimeHarvest Distributors,P012,208.94,6,0.86,25,400
+SUP02,MetroExpress Wholesale,P012,264.65,2,0.92,10,200
+SUP04,Apex Consumer Goods,P013,390.01,4,0.9,15,250
+SUP03,PrimeHarvest Distributors,P013,366.8,6,0.85,20,300
+SUP02,MetroExpress Wholesale,P013,450.37,2,0.92,10,180
+SUP04,Apex Consumer Goods,P014,195.01,4,0.91,20,400
+SUP03,PrimeHarvest Distributors,P014,178.29,6,0.86,30,500
+SUP02,MetroExpress Wholesale,P014,232.15,2,0.92,15,250
+SUP04,Apex Consumer Goods,P015,325.01,4,0.91,15,300
+SUP03,PrimeHarvest Distributors,P015,301.8,6,0.86,25,350
+SUP02,MetroExpress Wholesale,P015,380.73,2,0.93,10,220
