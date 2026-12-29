@@ -1,55 +1,111 @@
-# SupplyGuard AI — Autonomous Retail Supply Chain Intelligence & Procurement Agent
+# SupplyGuard AI
+### Autonomous AI-Powered Procurement & Supply Chain Intelligence Platform
 
-> **"Don't just predict what to buy. Decide what, when, how much, and from whom to buy."**
+**SupplyGuard AI** is an intelligent procurement management platform designed to simplify and optimize supply chain operations through data-driven insights and automated decision-making.
 
-SupplyGuard AI is a deterministic, budget-aware, multi-branch retail inventory and procurement decision-making platform built for supermarkets, retailers, and wholesalers.
+It helps businesses make smarter procurement decisions by evaluating suppliers, monitoring inventory across multiple branches, identifying potential shortages, and generating actionable alerts.
 
-## Key Capabilities (4 Core Sections)
+## Problem Statement
 
-1. **Command Center** — Real-time inventory KPIs, critical stock & overstock alerts, budget posture, 90-day demand trends, category valuation, supplier performance, and recommended actions.
-2. **Inventory Intelligence** — CSV/Excel upload with validation, category/branch/risk filters, stockout detection, ML demand analysis, reorder matrix, cross-store redistribution, anomaly detection, and expiry waste analysis.
-3. **AI Procurement Agent** — Central intelligence hub organized into three sub-sections:
-   - *Supplier & Procurement Optimization*: configurable supplier scoring, cross-store transfers, strict INR budget optimization, and per-SKU explainability.
-   - *Crisis Simulation*: supplier disruption, delivery delays, emergency budget evaluation, and recovery planning.
-   - *What-if & Strategy Simulator*: Cheapest vs. Fastest vs. Intelligent Hybrid strategy comparison plus interactive demand, delay, budget, and growth stress testing.
-4. **Purchase Orders** — Duplicate-safe PO generation, manager Approve/Reject workflow, approved spending metrics, and ReportLab INR PDF export.
-5. **SmartScan** — Camera QR/barcode scanner with manual SKU fallback, cart checkout simulation, atomic stock deduction on sale confirmation, 5-tier inventory priority ranking, real-time dashboard/agent sync, and CSV transaction persistence.
+Traditional procurement systems often involve manual supplier comparisons, disconnected inventory tracking, delayed shortage detection, and inefficient purchasing decisions.
 
-## Project Structure
+These challenges can lead to:
+- Unnecessary procurement costs.
+- Inventory shortages and overstocking.
+- Delayed purchasing decisions.
+- Difficulty comparing multiple suppliers.
+- Poor coordination between different branches.
 
-```text
-supplyguard-ai/
-├── app.py
-├── requirements.txt
-├── README.md
-├── data/
-│   ├── inventory.csv
-│   ├── suppliers.csv
-│   └── sales_history.csv
-└── modules/
-    ├── __init__.py
-    ├── currency.py
-    ├── demo_data.py
-    ├── inventory_engine.py
-    ├── forecasting_engine.py
-    ├── supplier_engine.py
-    ├── procurement_agent.py
-    ├── crisis_engine.py
-    ├── simulation_engine.py
-    ├── purchase_order.py
-    ├── ui_theme.py
-    └── pages.py
-```
+## Our Solution
 
-## Setup & Execution
+SupplyGuard AI brings essential procurement and inventory intelligence into one unified platform.
+
+Instead of managing different operations separately, the system helps users analyze supplier options, monitor stock availability, identify inventory gaps, and make informed procurement decisions.
+
+## Key Features
+
+- **Intelligent Supplier Comparison:** Compare suppliers based on product availability, pricing, and quality.
+- **Multi-Branch Inventory Monitoring:** Track product availability across different branches.
+- **Smart Shortage Detection:** Identify products that may require replenishment.
+- **Automated Alerts:** Notify users about inventory shortages and important procurement conditions.
+- **Procurement Decision Support:** Help businesses identify suitable suppliers and make informed purchasing decisions.
+- **Centralized Dashboard:** Access important procurement and inventory insights through a unified interface.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core development and business logic |
+| Streamlit | Interactive application interface |
+| Pandas | Data processing and analysis |
+| AI/Decision Logic | Procurement intelligence and recommendations |
+| CSV / Data Files | Data storage and management |
+
+*The technology list can be updated to match the final implementation.*
+
+## System Workflow
+
+1. Collect product, supplier, and inventory information.
+2. Process and analyze the available data.
+3. Compare suppliers using relevant parameters.
+4. Monitor inventory across branches.
+5. Identify potential shortages.
+6. Generate alerts and procurement recommendations.
+7. Present insights through the dashboard.
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.10 or above
+- pip package manager
+- Git
+
+### Installation
+
+**1. Clone the repository**
 
 ```bash
-cd supplyguard-ai
+git clone https://github.com/sanjeevani-tyagi-25/SupplyGuard-AI.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd SupplyGuard-AI
+```
+
+**3. Install dependencies**
+
+```bash
 pip install -r requirements.txt
+```
+
+**4. Run the application**
+
+```bash
 streamlit run app.py
 ```
 
-## Prototype & Data Notes
+## Future Scope
 
-- All financial estimates, supplier quotes, and crisis timeline events are computed deterministically from the included sample datasets (`data/`) or user-uploaded files, with no external API keys required.
-- Purchase Order approvals update session state and generate PDF documents for governance sign-off; no live vendor EDI orders are transmitted.
+- Integration with real-time supplier APIs.
+- Advanced demand forecasting.
+- AI-powered procurement recommendations.
+- Integration with ERP and inventory management systems.
+- Automated purchase order generation.
+- Advanced analytics and reporting.
+
+## Project Information
+
+**Project Name:** SupplyGuard AI
+
+**Category:** AI / ML – Procurement & Supply Chain Management
+
+**Developed by:** Chain Guardians
+
+**Institution:** COER University
+
+---
+
+*Making procurement smarter, faster, and more intelligent with AI.*
